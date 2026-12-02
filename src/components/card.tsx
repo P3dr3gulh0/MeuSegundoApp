@@ -15,7 +15,8 @@ export default function Card({
         <View style={styles.container}>
             {/* <Text>{img}</Text> */}
             <Text style={styles.titulo}>{titulo}</Text>
-            <Text>{descricao}</Text>
+            <Text style={styles.descricao}>{descricao}</Text>
+
         </View>
         
     );
@@ -28,11 +29,17 @@ const styles = StyleSheet.create({
         height: 200,
         padding: 5,
         margin: 10,
-        borderWidth: 1,
-        borderColor: '#fff',
+        
+        borderWidth: 3,
+        borderColor: '#1A1D24',
+        borderRadius: 10,
+        backgroundColor: '#A1A1AA',
     },
     titulo:{
-        color: '#fff',
+        color: '#1A1D24',
+    },
+    descricao:{
+        color:'#1A1D24',
     }
 });
 

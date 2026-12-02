@@ -1,4 +1,5 @@
 import Card from '@/components/card';
+import Header from '@/components/header';
 import { StyleSheet, Text, View } from 'react-native';
 
 export default function HomeScreen(){
@@ -6,6 +7,7 @@ export default function HomeScreen(){
 
     <View style={styles.container}>
       <Text></Text>
+      <Header titulo="Ultima Fila"/>
       <Card titulo="Titulo" descricao="Descrição"/>
     </View>
   );
@@ -14,6 +16,7 @@ export default function HomeScreen(){
 const styles = StyleSheet.create({
   container:{
     flex: 1,
-    backgroundColor: '#0F1014',
+    backgroundColor: '#ad0a12',
+    color: '#F4F4F5',
   }
 })
